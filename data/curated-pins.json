@@ -1,0 +1,362 @@
+{
+  "_readme": "Pins post only when enabled is true here AND approved is true on the Pin. One a day, in this order. See docs/pinterest-reconnect.md.",
+  "enabled": false,
+  "boards": [
+    {
+      "name": "Book of Shadows & Grimoire Pages",
+      "description": "Printable grimoire pages, Book of Shadows ideas, moon journals and Wheel of the Year pages."
+    },
+    {
+      "name": "Kitchen Witch & Green Witch Journal",
+      "description": "Kitchen witch and green witch journaling: herbs, tea, recipes, sabbat feasts and garden pages."
+    },
+    {
+      "name": "Home Renovation Planning",
+      "description": "Home renovation planning: remodel budgets, contractor quotes, materials and room-by-room checklists."
+    },
+    {
+      "name": "Calm Down Corner Ideas",
+      "description": "Calm down corner ideas for home and classroom: breathing exercises, feelings printables and coping skills for kids."
+    }
+  ],
+  "pins": [
+    {
+      "id": "bos-cover",
+      "board": "Book of Shadows & Grimoire Pages",
+      "title": "Printable Book of Shadows: 88 Grimoire Journal Pages to Fill In",
+      "description": "Start your own Book of Shadows with 88 illustrated grimoire pages on aged parchment. Room for spells, moon phases, sabbats, herbs, crystals, tarot and shadow work. Digital download to print at home in US Letter, A4 or A5.",
+      "alt_text": "Printable Book of Shadows with a black cat cover in an open ring binder, surrounded by candles and dried lavender",
+      "link": "https://blissfoxstudio.com/listing/4552648203/book-of-shadows-printable-journal",
+      "image": "bos-cover.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "dark",
+        "headline": "Start your own Book of Shadows",
+        "sub": "Print it, bind it, make it yours",
+        "foot": "88 pages · US Letter, A4 & A5 · Digital download",
+        "size": 100,
+        "photos": [
+          [
+            "4552648203-01.jpg",
+            0,
+            0,
+            1,
+            0.64
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kw-cover",
+      "board": "Kitchen Witch & Green Witch Journal",
+      "title": "Kitchen Witch Grimoire: 88 Printable Herbal Recipe Journal Pages",
+      "description": "A working journal for the kitchen witch: recipe and working pages, tea blends, tincture logs, herb profiles, garden notes and a feast page for each of the eight sabbats. Digital download to print at home.",
+      "alt_text": "Three parchment kitchen witch journal pages on a rustic table with herbs, honey and a candle",
+      "link": "https://blissfoxstudio.com/listing/4571920011/kitchen-witch-printable-88-page-green",
+      "image": "kw-cover.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "dark",
+        "headline": "A grimoire for the kitchen witch",
+        "sub": "Recipes, herbs, tea & the garden",
+        "foot": "88 pages · US Letter, A4 & A5 · Digital download",
+        "size": 96,
+        "photos": [
+          [
+            "4571920011-01.jpg",
+            0,
+            0.36,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ren-budget",
+      "board": "Home Renovation Planning",
+      "title": "Home Renovation Budget Planner: Track Estimated, Actual and Paid",
+      "description": "Keep a remodel on budget. Compare estimated, actual and paid costs by room and category, with totals that update as you type. Interactive digital planner that opens in your browser on a laptop or desktop. No subscription.",
+      "alt_text": "Renovation planner budget screen showing total budget, committed, paid, amounts due and a cost breakdown chart",
+      "link": "https://blissfoxstudio.com/listing/4582128046/home-renovation-planner-budget-tracker",
+      "image": "ren-budget.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "cream",
+        "headline": "Stop renovation budget creep",
+        "sub": "See what is committed, paid and left",
+        "foot": "For laptop or desktop · No subscription",
+        "size": 88,
+        "photos": [
+          [
+            "4582128046-07.jpg",
+            0.05,
+            0.33,
+            0.95,
+            0.84
+          ],
+          [
+            "4582128046-08.jpg",
+            0.08,
+            0.27,
+            0.92,
+            0.88
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calm-kit",
+      "board": "Calm Down Corner Ideas",
+      "title": "Calm Down Corner Printables for Kids: 40-Page SEL Kit",
+      "description": "Set up a calm down corner at home or in the classroom with 40 printable pages: feelings thermometer, emotion cards, breathing exercises, coping skills, posters and coloring pages. Made for ages 5 to 10. Digital download.",
+      "alt_text": "Collage of fox-themed calm down corner printables including feelings pages, affirmations and coloring sheets",
+      "link": "https://blissfoxstudio.com/listing/4548301406/bliss-fox-calm-corner-kit-sel-printable",
+      "image": "calm-kit.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "calm",
+        "headline": "Set up a calm down corner",
+        "sub": "Feelings, breathing & coping skills",
+        "foot": "40 printable pages · Ages 5–10 · Digital download",
+        "size": 92,
+        "photos": [
+          [
+            "4548301406-02.jpg",
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bos-sabbats",
+      "board": "Book of Shadows & Grimoire Pages",
+      "title": "Wheel of the Year Journal Pages: All 8 Sabbats, Printable",
+      "description": "A journal page for every sabbat: Samhain, Yule, Imbolc, Ostara, Beltane, Litha, Lughnasadh and Mabon, plus an illustrated Wheel of the Year. Part of an 88-page printable Book of Shadows with Northern and Southern Hemisphere dates.",
+      "alt_text": "Eight illustrated parchment sabbat journal pages, from Samhain to Mabon",
+      "link": "https://blissfoxstudio.com/listing/4552648203/book-of-shadows-printable-journal",
+      "image": "bos-sabbats.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "parchment",
+        "headline": "A page for every sabbat",
+        "sub": "Wheel of the Year journal pages",
+        "foot": "Part of the 88-page Book of Shadows",
+        "size": 98,
+        "photos": [
+          [
+            "4552648203-06.jpg",
+            0,
+            0.17,
+            1,
+            0.93
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kw-tea",
+      "board": "Kitchen Witch & Green Witch Journal",
+      "title": "Tea Blending and Tincture Log Pages, Printable Herbal Journal",
+      "description": "Keep track of what you brew. Printable pages for tea blending, herb correspondences, tinctures, syrups, vinegars and moon water, part of an 88-page kitchen witch journal. A place to record your practice, not medical advice.",
+      "alt_text": "Six illustrated parchment journal pages for tea blending, tincture logs, syrups and vinegars",
+      "link": "https://blissfoxstudio.com/listing/4571920011/kitchen-witch-printable-88-page-green",
+      "image": "kw-tea.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "parchment",
+        "headline": "Log every tea, tincture & tonic",
+        "sub": "Printable herbal journal pages",
+        "foot": "Part of the 88-page Kitchen Witch journal",
+        "size": 94,
+        "photos": [
+          [
+            "4571920011-06.jpg",
+            0,
+            0.17,
+            1,
+            0.93
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ren-quotes",
+      "board": "Home Renovation Planning",
+      "title": "How to Compare Contractor Quotes Side by Side: Remodel Planner",
+      "description": "Line up contractor quotes for the same job by price, timeline, warranty, deposit and what is included, then add your pick to the budget. Part of an interactive home renovation planner for laptop or desktop. Digital download.",
+      "alt_text": "Three cabinet installation quotes compared side by side with price, timeline, warranty and deposit",
+      "link": "https://blissfoxstudio.com/listing/4582128046/home-renovation-planner-budget-tracker",
+      "image": "ren-quotes.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "cream",
+        "headline": "Compare contractor quotes side by side",
+        "sub": "Price, timeline, warranty & deposit",
+        "foot": "For laptop or desktop · No subscription",
+        "size": 88,
+        "photos": [
+          [
+            "4582128046-10.jpg",
+            0.06,
+            0.29,
+            0.94,
+            0.84
+          ],
+          [
+            "4582128046-11.jpg",
+            0.09,
+            0.26,
+            0.91,
+            0.84
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bun-cover",
+      "board": "Book of Shadows & Grimoire Pages",
+      "title": "Printable Grimoire Bundle: Book of Shadows and Kitchen Witch Journal",
+      "description": "Two matching 88-page journals for one binder: a Book of Shadows for spells, moon work and divination, and a Kitchen and Green Witch volume for recipes, herbs and the garden. 176 printable pages. Digital download.",
+      "alt_text": "Two matching parchment journal covers, Book of Shadows with a black cat and The Kitchen and Green Witch",
+      "link": "https://blissfoxstudio.com/listing/4572355136/book-of-shadows-bundle-2-printable",
+      "image": "bun-cover.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "dark",
+        "headline": "Two grimoires, one binder",
+        "sub": "Book of Shadows + Kitchen & Green Witch",
+        "foot": "176 pages · US Letter, A4 & A5 · Digital download",
+        "size": 100,
+        "photos": [
+          [
+            "4572355136-01.jpg",
+            0,
+            0.33,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calm-breathing",
+      "board": "Calm Down Corner Ideas",
+      "title": "Breathing Exercises for Kids: Printable Calm Down Corner Poster",
+      "description": "Four simple breathing exercises kids can copy: balloon breath, candle breath, bunny breath and tail hug breath. Part of a 40-page calm down corner kit for home, classroom or counseling spaces. Digital download.",
+      "alt_text": "Fox breathing exercise poster showing balloon, candle, bunny and tail hug breaths",
+      "link": "https://blissfoxstudio.com/listing/4548301406/bliss-fox-calm-corner-kit-sel-printable",
+      "image": "calm-breathing.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "calm",
+        "headline": "4 breathing exercises kids can copy",
+        "sub": "From the Bliss Fox calm corner kit",
+        "foot": "40 printable pages · Ages 5–10 · Digital download",
+        "size": 84,
+        "photos": [
+          [
+            "4548301406-05.jpg",
+            0,
+            0,
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bos-moon",
+      "board": "Book of Shadows & Grimoire Pages",
+      "title": "Moon Journal Pages: Moon Tracker, New Moon and Full Moon Printables",
+      "description": "Follow the lunar year with a moon tracker plus new moon, full moon, moon water and esbat pages. Part of an 88-page printable Book of Shadows on illustrated parchment. Digital download to print at home.",
+      "alt_text": "Six illustrated parchment moon journal pages including a moon tracker, full moon page and esbat record",
+      "link": "https://blissfoxstudio.com/listing/4552648203/book-of-shadows-printable-journal",
+      "image": "bos-moon.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "parchment",
+        "headline": "Moon journal pages for your grimoire",
+        "sub": "Tracker, new moon, full moon & esbats",
+        "foot": "Part of the 88-page Book of Shadows",
+        "size": 90,
+        "photos": [
+          [
+            "4552648203-05.jpg",
+            0,
+            0.17,
+            1,
+            0.96
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bl-open",
+      "board": "Book of Shadows & Grimoire Pages",
+      "title": "Blank Grimoire Pages: 68 Printable Parchment Journal Papers",
+      "description": "Prefer to write it all yourself? 68 decorated parchment pages with borders and spot art and no printed words. For a hand-lettered Book of Shadows, junk journal or scrapbook. Digital download in US Letter, A4 and A5.",
+      "alt_text": "Twelve blank decorated parchment pages with botanical borders and small illustrations",
+      "link": "https://blissfoxstudio.com/listing/4572689600/blank-grimoire-pages-printable-68",
+      "image": "bl-open.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "parchment",
+        "headline": "Blank grimoire pages, no printed words",
+        "sub": "For your own hand & headings",
+        "foot": "68 pages · US Letter, A4 & A5 · Digital download",
+        "size": 88,
+        "photos": [
+          [
+            "4572689600-03.jpg",
+            0,
+            0.16,
+            1,
+            0.94
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kw-garden",
+      "board": "Kitchen Witch & Green Witch Journal",
+      "title": "Garden Journal Printable: Garden Plan and Plant Profile Pages",
+      "description": "Plan the garden and remember what worked. Printable garden plan, plant profile, companion planting, harvest log and moon planting pages, part of an 88-page kitchen and green witch journal. Digital download.",
+      "alt_text": "Garden plan and plant profile journal pages on a weathered potting table with terracotta pots",
+      "link": "https://blissfoxstudio.com/listing/4571920011/kitchen-witch-printable-88-page-green",
+      "image": "kw-garden.jpg",
+      "approved": false,
+      "posted_at": null,
+      "design": {
+        "theme": "dark",
+        "headline": "A garden journal for green witches",
+        "sub": "Plans, plant profiles & harvest logs",
+        "foot": "Part of the 88-page Kitchen Witch journal",
+        "size": 94,
+        "photos": [
+          [
+            "4571920011-16.jpg",
+            0,
+            0.32,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  ]
+}

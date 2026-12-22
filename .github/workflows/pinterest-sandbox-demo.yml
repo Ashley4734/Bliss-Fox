@@ -35,6 +35,7 @@ jobs:
           PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
           PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
           PINTEREST_SANDBOX_REFRESH_TOKEN: ${{ secrets.PINTEREST_SANDBOX_REFRESH_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }} # saves the replacement sign-in
           PINTEREST_ENV: sandbox
           MODE: demo
         run: node scripts/pinterest-publish.mjs

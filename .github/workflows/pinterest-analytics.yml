@@ -22,7 +22,7 @@ permissions:
   issues: write
 
 concurrency:
-  group: pinterest-analytics
+  group: pinterest # shared: each run replaces the saved sign-in
   cancel-in-progress: false
 
 jobs:
@@ -42,6 +42,7 @@ jobs:
           PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
           PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
           PINTEREST_REFRESH_TOKEN: ${{ secrets.PINTEREST_REFRESH_TOKEN }}
+          GH_PAT: ${{ secrets.GH_PAT }} # saves the replacement sign-in
           LOOKBACK_DAYS: ${{ inputs.lookback_days || '30' }}
           MAX_ANALYZE: ${{ inputs.max_analyze || '120' }}
         run: node scripts/pinterest-analytics.mjs

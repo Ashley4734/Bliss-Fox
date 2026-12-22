@@ -21,6 +21,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
+import { getAccessToken as refreshAccessToken } from './lib/pinterest-token.mjs';
 
 const API = 'https://api.pinterest.com/v5';
 const APP_ID = (process.env.PINTEREST_APP_ID || '').trim();
@@ -46,17 +47,7 @@ async function getAccessToken() {
   if (!APP_ID || !APP_SECRET || !REFRESH_TOKEN) {
     throw new Error('Missing PINTEREST_APP_ID / PINTEREST_APP_SECRET / PINTEREST_REFRESH_TOKEN.');
   }
-  const basic = Buffer.from(`${APP_ID}:${APP_SECRET}`).toString('base64');
-  const res = await fetch(`${API}/oauth/token`, {
-    method: 'POST',
-    headers: { Authorization: `Basic ${basic}`, 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ grant_type: 'refresh_token', refresh_token: REFRESH_TOKEN }),
-  });
-  const text = await res.text();
-  if (!res.ok) throw new Error(`Token refresh failed: HTTP ${res.status}. ${text.slice(0, 200)}`);
-  const data = JSON.parse(text);
-  if (!data.access_token) throw new Error('Token refresh returned no access_token.');
-  return data.access_token;
+  return refreshAccessToken({ appId: APP_ID, appSecret: APP_SECRET, refreshToken: REFRESH_TOKEN, tokenUrl: `${API}/oauth/token`, secretName: 'PINTEREST_REFRESH_TOKEN' });
 }
 
 // GET with retry on 429 (honors Retry-After) and transient 5xx.
