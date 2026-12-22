@@ -1,6 +1,6 @@
 {
   "_readme": "Pins post only when enabled is true here AND approved is true on the Pin. One a day, in this order. See docs/pinterest-reconnect.md.",
-  "enabled": false,
+  "enabled": true,
   "boards": [
     {
       "name": "Book of Shadows & Grimoire Pages",
